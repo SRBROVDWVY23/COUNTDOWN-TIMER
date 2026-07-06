@@ -1,0 +1,12 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+#display {
+    margin-top: 20px;
+    font-size: 1.2em;
+}
+span {
+    font-weight: bold;
+    color: #007bff;
+}
